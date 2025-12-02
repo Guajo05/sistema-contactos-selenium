@@ -1,0 +1,10 @@
+# Aplicación Flask
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+Werkzeug==2.3.7
+
+# Pruebas automáticas
+selenium==4.15.2
+pytest==7.4.3
+pytest-html==4.0.2
+webdriver-manager==4.0.1
